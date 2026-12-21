@@ -242,6 +242,11 @@ app.delete('/api/admin/problems/:id', async (req, res) => {
   res.json({ deleted: true, id });
 });
 
-app.listen(PORT, () => {
-  console.log(`Server backend Monsakun berjalan di http://localhost:${PORT}`);
-});
+// Di laptop jalankan app.listen; di Vercel cukup diekspor sebagai handler
+if (require.main === module) {
+  app.listen(PORT, () => {
+    console.log(`Server backend Monsakun berjalan di http://localhost:${PORT}`);
+  });
+}
+
+module.exports = app;
