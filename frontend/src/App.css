@@ -1,0 +1,756 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f6f9fe;
+  color: #1e293b;
+  line-height: 1.5;
+}
+
+/* ---------- Layout Utama (Sidebar + Area Kanan) ---------- */
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 240px;
+  flex-shrink: 0;
+  background-color: #ffffff;
+  border-right: 1px solid #e6edf5;
+  padding: 20px 14px;
+  display: flex;
+  flex-direction: column;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 8px 20px;
+  cursor: pointer;
+}
+
+.brand-icon-box {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background-color: #fef3c7;
+  border: 1px solid #fde68a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: #0f172a;
+  line-height: 1.2;
+}
+
+.brand-sub {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.sidebar-label {
+  font-size: 11px;
+  font-weight: bold;
+  color: #94a3b8;
+  letter-spacing: 0.6px;
+  padding: 6px 10px;
+}
+
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.menu-item {
+  width: 100%;
+  border: none;
+  background-color: transparent;
+  color: #475569;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 12px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  text-align: left;
+}
+
+.menu-item:hover {
+  background-color: #f1f5f9;
+}
+
+.menu-item.active {
+  background-color: #eef5ff;
+  color: #2563eb;
+}
+
+.active-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #2563eb;
+}
+
+.help-box {
+  margin-top: auto;
+  background-color: #fffdf4;
+  border: 1px solid #fde68a;
+  border-radius: 12px;
+  padding: 14px;
+  font-size: 12px;
+  color: #64748b;
+}
+
+.help-icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1.5px solid #d97706;
+  color: #d97706;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+}
+
+.help-box strong {
+  display: block;
+  color: #1e293b;
+  margin-bottom: 4px;
+  font-size: 13px;
+}
+
+.help-box p {
+  margin: 0;
+}
+
+/* ---------- Topbar ---------- */
+.main-area {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.topbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e6edf5;
+  padding: 12px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.breadcrumb {
+  display: flex;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.btn-outline {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 13px;
+  color: #334155;
+  cursor: pointer;
+}
+
+.btn-outline:hover {
+  background-color: #f8fafc;
+}
+
+.profile-chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: #e0edff;
+  color: #2563eb;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-name {
+  font-size: 13px;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.profile-sub {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.content {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+/* ---------- Hero Banner ---------- */
+.hero-banner {
+  background: linear-gradient(125deg, #ebf4ff 0%, #f5f9ff 58%, #fff8eb 100%);
+  border: 1px solid #e2ecfb;
+  border-radius: 18px;
+  padding: 28px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.hero-badge {
+  display: inline-block;
+  background-color: #ffffff;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 5px 12px;
+  border-radius: 999px;
+  box-shadow: 0 2px 6px rgba(37, 99, 235, 0.08);
+  margin-bottom: 12px;
+}
+
+.hero-text h2 {
+  margin: 0 0 6px;
+  font-size: 30px;
+  color: #0f172a;
+}
+
+.hero-text p {
+  margin: 0 0 18px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.name-form {
+  display: flex;
+  gap: 8px;
+  max-width: 340px;
+}
+
+.btn-hero {
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+/* ---------- Ilustrasi Sempoa, 7+3 & Bintang ---------- */
+.hero-art {
+  position: relative;
+  width: 220px;
+  height: 150px;
+  flex-shrink: 0;
+}
+
+.abacus-card {
+  position: absolute;
+  right: 28px;
+  bottom: 8px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 6px;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.1);
+}
+
+.float-card {
+  position: absolute;
+  background-color: #ffffff;
+  border-radius: 12px;
+  font-weight: bold;
+  box-shadow: 0 8px 18px rgba(15, 23, 42, 0.08);
+}
+
+.float-math {
+  top: 4px;
+  right: 2px;
+  padding: 6px 12px;
+  font-size: 14px;
+  color: #334155;
+  transform: rotate(10deg);
+}
+
+.float-star {
+  bottom: 18px;
+  left: 4px;
+  padding: 8px 10px;
+  font-size: 18px;
+  transform: rotate(-10deg);
+}
+
+/* ---------- Statistik Ringkasan ---------- */
+.section-head h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #0f172a;
+}
+
+.section-head p {
+  margin: 2px 0 14px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.stat-card {
+  background-color: #ffffff;
+  border: 1px solid #e6edf5;
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.stat-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.icon-yellow {
+  background-color: #fef9c3;
+}
+
+.icon-blue {
+  background-color: #e0edff;
+}
+
+.icon-green {
+  background-color: #dcfce7;
+}
+
+.stat-value {
+  font-size: 22px;
+  font-weight: bold;
+  color: #0f172a;
+  line-height: 1.2;
+}
+
+.stat-title {
+  font-size: 13px;
+  font-weight: bold;
+  color: #475569;
+}
+
+.stat-sub {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+/* ---------- Bagian Bawah (Level + Progres) ---------- */
+.bottom-grid {
+  display: grid;
+  grid-template-columns: 1.8fr 1fr;
+  gap: 14px;
+}
+
+.card-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.link-btn {
+  border: none;
+  background: transparent;
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.level-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.level-row {
+  border: 1px solid #eef2f7;
+  border-radius: 12px;
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.level-row-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.level-badge {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.badge-1 {
+  background-color: #dcfce7;
+}
+
+.badge-2 {
+  background-color: #dbeafe;
+}
+
+.badge-3 {
+  background-color: #ffedd5;
+}
+
+.link-start {
+  border: none;
+  background: transparent;
+  font-weight: bold;
+  font-size: 13px;
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+.start-1 {
+  color: #16a34a;
+}
+
+.start-2 {
+  color: #2563eb;
+}
+
+.start-3 {
+  color: #ea580c;
+}
+
+.link-start:hover {
+  background-color: #f1f5f9;
+}
+
+.progress-number {
+  font-size: 28px;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+.progress-number .muted {
+  font-size: 14px;
+}
+
+.progress-track {
+  width: 100%;
+  height: 10px;
+  border-radius: 999px;
+  background-color: #e2e8f0;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background-color: #3b82f6;
+}
+
+/* ---------- Kotak & Komponen Umum (PlayBoard, Ranking, Admin) ---------- */
+.card-box {
+  background-color: #ffffff;
+  border: 1px solid #e6edf5;
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.level-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.level-card {
+  margin-bottom: 0;
+  border-top: 4px solid #3b82f6;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.level-card h3,
+.level-card p {
+  margin: 0;
+}
+
+.level-card .btn {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+.level-1 {
+  border-top-color: #22c55e;
+}
+.level-1 .btn-primary {
+  background-color: #16a34a;
+  border-color: #16a34a;
+}
+
+.level-2 {
+  border-top-color: #3b82f6;
+}
+
+.level-3 {
+  border-top-color: #f97316;
+}
+.level-3 .btn-primary {
+  background-color: #ea580c;
+  border-color: #ea580c;
+}
+
+.btn {
+  padding: 8px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #1e293b;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn:hover:not(:disabled) {
+  background-color: #f1f5f9;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background-color: #3b82f6;
+  border-color: #3b82f6;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: #2563eb;
+}
+
+.btn-danger {
+  background-color: #ef4444;
+  border-color: #ef4444;
+  color: #ffffff;
+}
+
+.btn-danger:hover:not(:disabled) {
+  background-color: #dc2626;
+}
+
+.input,
+.select,
+.textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  background-color: #ffffff;
+}
+
+.input:focus,
+.select:focus,
+.textarea:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+/* ---------- Papan Main Monsakun ---------- */
+.slot-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 14px 0;
+}
+
+.slot-item {
+  border: 2px dashed #eab308;
+  border-radius: 10px;
+  padding: 10px 12px;
+  background-color: #fefce8;
+  cursor: pointer;
+  min-height: 46px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.slot-item.filled {
+  border-style: solid;
+  border-color: #3b82f6;
+  background-color: #eff6ff;
+}
+
+.bank-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 14px 0;
+}
+
+.sentence-card {
+  width: 100%;
+  text-align: left;
+  padding: 10px 12px;
+  border: 1px solid #dbeafe;
+  border-left: 4px solid #3b82f6;
+  border-radius: 10px;
+  background-color: #ffffff;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.sentence-card:hover:not(:disabled) {
+  background-color: #eff6ff;
+}
+
+.sentence-card:disabled {
+  background-color: #e2e8f0;
+  border-left-color: #94a3b8;
+  color: #64748b;
+  cursor: not-allowed;
+}
+
+/* ---------- Alert & Tabel ---------- */
+.alert {
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin: 12px 0;
+  font-size: 14px;
+}
+
+.alert-success {
+  background-color: #dcfce7;
+  border: 1px solid #22c55e;
+  color: #166534;
+}
+
+.alert-error {
+  background-color: #fee2e2;
+  border: 1px solid #ef4444;
+  color: #991b1b;
+}
+
+.row-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.table th,
+.table td {
+  border: 1px solid #e2e8f0;
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.table th {
+  background-color: #eef5ff;
+  color: #1e3a8a;
+}
+
+.form-group {
+  margin-bottom: 12px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+
+.muted {
+  color: #64748b;
+  font-size: 13px;
+}
+
+/* ---------- Responsif Layar Kecil / HP ---------- */
+@media (max-width: 768px) {
+  .app-layout {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #e6edf5;
+  }
+  .help-box {
+    display: none;
+  }
+  .hero-banner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .hero-art {
+    display: none;
+  }
+  .bottom-grid {
+    grid-template-columns: 1fr;
+  }
+}
